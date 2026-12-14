@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/megavathmallesh/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/megavathmallesh/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/megavathmallesh/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/megavathmallesh/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/megavathmallesh/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3903-smallest-stable-index-i](https://github.com/megavathmallesh/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/megavathmallesh/DSA/tree/master/3904-smallest-stable-index-ii) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/megavathmallesh/DSA/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/megavathmallesh/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/megavathmallesh/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
